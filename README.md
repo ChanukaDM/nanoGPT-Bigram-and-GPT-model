@@ -18,9 +18,9 @@ nanoGPT-Bigram-and-GPT-model/
 ├── input.txt              # Training dataset (Shakespeare text)
 ├── output.txt             # Generated text samples
 ├── checkpoints/           # Saved model weights
-│   ├── Bigram_ckpt.pt
-│   ├── Bigram_with_SHA.pt
-│   └── Bigram_with_MHA.pt
+│   ├── Bigram_ckpt.pt     # Original Bigram
+│   ├── Bigram_with_SHA.pt #Self head
+│   └── Bigram_with_MHA.pt #Multi Head Approach
 └── README.md
 ```
 
